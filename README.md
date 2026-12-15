@@ -622,6 +622,17 @@ Tambien ultimamente le estoy agarrando el gusto a la electronica y electromecani
 <!-- AUTO-FRAMEWORKS -->
 ## 🚀 Frameworks detectados (solo frameworks reales)
 
+- **Bootstrap**: 1500 apariciones (~42.1%)
+- **React**: 900 apariciones (~25.3%)
+- **Express**: 400 apariciones (~11.2%)
+- **Hibernate**: 200 apariciones (~5.6%)
+- **TensorFlow**: 121 apariciones (~3.4%)
+- **Keras**: 121 apariciones (~3.4%)
+- **Scikit-Learn**: 121 apariciones (~3.4%)
+- **Spring Boot**: 100 apariciones (~2.8%)
+- **React Router**: 100 apariciones (~2.8%)
+## 🚀 Frameworks detectados (solo frameworks reales)
+
 - **Bootstrap**: 1500 apariciones (~39.5%)
 - **React**: 900 apariciones (~23.7%)
 - **Express**: 400 apariciones (~10.5%)
