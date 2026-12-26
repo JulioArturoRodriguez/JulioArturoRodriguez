@@ -1,9 +1,9 @@
 ## 📚 Librerías detectadas
 
-- **JWT**: 578 apariciones (~33.2%)
-- **Mongoose**: 395 apariciones (~22.7%)
-- **Bcrypt**: 295 apariciones (~17.0%)
-- **Lombok**: 196 apariciones (~11.3%)
-- **NumPy**: 92 apariciones (~5.3%)
-- **Pandas**: 92 apariciones (~5.3%)
-- **Matplotlib**: 92 apariciones (~5.3%)
+- **JWT**: 600 apariciones (~33.3%)
+- **Mongoose**: 400 apariciones (~22.2%)
+- **Bcrypt**: 300 apariciones (~16.7%)
+- **Lombok**: 200 apariciones (~11.1%)
+- **NumPy**: 100 apariciones (~5.6%)
+- **Pandas**: 100 apariciones (~5.6%)
+- **Matplotlib**: 100 apariciones (~5.6%)
