@@ -1801,6 +1801,11 @@ Tambien ultimamente le estoy agarrando el gusto a la electronica y electromecani
 - **Selenium**: 2 repos
 - **Postman**: 1 repos
 - **Insomnia**: 1 repos
+## Testing detectado automáticamente
+
+- **Selenium**: 2 repos
+- **Postman**: 1 repos
+- **Insomnia**: 1 repos
 
 ## 📊 Herramientas
 ![Herramientas](output/tools.png)
